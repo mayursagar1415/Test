@@ -1,0 +1,19 @@
+[
+  {
+    "id": "usr_mayur_01",
+    "email": "mayursagar1415@gmail.com",
+    "password": "MAYURsa@490",
+    "name": "Mayur Sagar",
+    "plan": "PRO",
+    "credits": 2405,
+    "maxCredits": 3000,
+    "referral_code": "MAYURAD490",
+    "youtubeChannel": {
+      "connected": true,
+      "channelId": "UC_autodraft_creator",
+      "channelName": "Mayur Animation Studio",
+      "subscribers": 14200
+    },
+    "createdAt": "2026-01-15T10:00:00.000Z"
+  }
+]

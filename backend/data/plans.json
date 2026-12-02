@@ -1,0 +1,72 @@
+{
+  "MONTHLY": [
+    {
+      "id": "plan_free",
+      "name": "Free",
+      "priceINR": 0,
+      "priceUSD": 0,
+      "credits": 100,
+      "features": [
+        "100 Monthly Credits",
+        "Standard Image Gen",
+        "Watermarked Exports"
+      ]
+    },
+    {
+      "id": "plan_base",
+      "name": "Base",
+      "priceINR": 799,
+      "priceUSD": 12,
+      "credits": 1000,
+      "features": [
+        "1,000 Monthly Credits",
+        "No Watermark",
+        "Voice Cloning (2 voices)",
+        "Commercial License"
+      ]
+    },
+    {
+      "id": "plan_pro",
+      "name": "Pro",
+      "priceINR": 1999,
+      "priceUSD": 29,
+      "credits": 3000,
+      "features": [
+        "3,000 Monthly Credits",
+        "Priority GPU Queue",
+        "Custom AI Model Training",
+        "Unlimited Storyboards",
+        "MCP Agent Access"
+      ]
+    }
+  ],
+  "YEARLY": [
+    {
+      "id": "plan_base_yr",
+      "name": "Base Yearly",
+      "priceINR": 7990,
+      "priceUSD": 119,
+      "credits": 12000,
+      "features": [
+        "12,000 Yearly Credits",
+        "2 Months Free",
+        "Voice Cloning",
+        "Commercial License"
+      ]
+    },
+    {
+      "id": "plan_pro_yr",
+      "name": "Pro Yearly",
+      "priceINR": 19990,
+      "priceUSD": 289,
+      "credits": 36000,
+      "features": [
+        "36,000 Yearly Credits",
+        "2 Months Free",
+        "Custom AI Training",
+        "Priority Queue",
+        "MCP Agent Access"
+      ]
+    }
+  ]
+}

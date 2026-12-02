@@ -1,0 +1,11 @@
+{
+  "name": "autodraft-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local Next.js + Express.js + JSON + Integrated MCP replica of Autodraft AI",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "start:mcp": "node mcp-server/index.js"
+  }
+}

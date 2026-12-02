@@ -1,0 +1,11 @@
+[
+  {
+    "id": "pay_1",
+    "amount": 1500,
+    "currency": "INR",
+    "method": "UPI",
+    "destination": "mayur@upi",
+    "status": "PAID",
+    "createdAt": "2026-11-10T10:00:00.000Z"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "v_arjun",
+    "name": "Arjun (Storyteller)",
+    "language": "English (IN)",
+    "gender": "Male",
+    "tag": "Built-in",
+    "cloned": false
+  },
+  {
+    "id": "v_ananya",
+    "name": "Ananya (Warm Narrator)",
+    "language": "Hindi",
+    "gender": "Female",
+    "tag": "Built-in",
+    "cloned": false
+  },
+  {
+    "id": "v_leo",
+    "name": "Leo (Cartoon Hero)",
+    "language": "English (US)",
+    "gender": "Male",
+    "tag": "Built-in",
+    "cloned": false
+  },
+  {
+    "id": "v_maya",
+    "name": "Maya (Kids & Rhymes)",
+    "language": "English (US)",
+    "gender": "Female",
+    "tag": "Built-in",
+    "cloned": false
+  },
+  {
+    "id": "v_vikram",
+    "name": "Vikram (Thriller Deep)",
+    "language": "English (IN)",
+    "gender": "Male",
+    "tag": "Custom",
+    "cloned": false
+  }
+]

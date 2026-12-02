@@ -1,0 +1,16 @@
+[
+  {
+    "id": "inv_9001",
+    "date": "2026-11-01",
+    "plan": "Pro Monthly",
+    "amount": "₹1,999",
+    "status": "PAID"
+  },
+  {
+    "id": "inv_8942",
+    "date": "2026-10-01",
+    "plan": "Pro Monthly",
+    "amount": "₹1,999",
+    "status": "PAID"
+  }
+]

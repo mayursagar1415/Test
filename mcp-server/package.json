@@ -1,0 +1,13 @@
+{
+  "name": "autodraft-mcp-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Integrated MCP server for AI agents to control the local Autodraft Studio",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  }
+}

@@ -1,0 +1,227 @@
+[
+  {
+    "id": "st_875ac2cf",
+    "title": "Autodraft Studio Showcase",
+    "prompt": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds.",
+    "style": "Cartoon Studio V2",
+    "status": "COMPLETED",
+    "outline": [
+      {
+        "chapter": 1,
+        "heading": "Chapter 1",
+        "summary": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 1 narration."
+      },
+      {
+        "chapter": 2,
+        "heading": "Chapter 2",
+        "summary": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 2 narration."
+      },
+      {
+        "chapter": 3,
+        "heading": "Chapter 3",
+        "summary": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 3 narration."
+      },
+      {
+        "chapter": 4,
+        "heading": "Chapter 4",
+        "summary": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 4 narration."
+      }
+    ],
+    "characters": [
+      {
+        "name": "Hero",
+        "role": "Protagonist",
+        "traits": "Brave"
+      }
+    ],
+    "scenes": [
+      {
+        "id": "sc_1",
+        "chapter": 1,
+        "heading": "Chapter 1",
+        "narration": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 1 narration.",
+        "dialogue": "Hero: \"Let's keep moving forward!\"",
+        "imageUrl": "/storage/images/sb_st_875ac2cf_1.svg",
+        "durationSec": 5
+      },
+      {
+        "id": "sc_2",
+        "chapter": 2,
+        "heading": "Chapter 2",
+        "narration": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 2 narration.",
+        "dialogue": "Hero: \"Let's keep moving forward!\"",
+        "imageUrl": "/storage/images/sb_st_875ac2cf_2.svg",
+        "durationSec": 5
+      },
+      {
+        "id": "sc_3",
+        "chapter": 3,
+        "heading": "Chapter 3",
+        "narration": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 3 narration.",
+        "dialogue": "Hero: \"Let's keep moving forward!\"",
+        "imageUrl": "/storage/images/sb_st_875ac2cf_3.svg",
+        "durationSec": 5
+      },
+      {
+        "id": "sc_4",
+        "chapter": 4,
+        "heading": "Chapter 4",
+        "narration": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 4 narration.",
+        "dialogue": "Hero: \"Let's keep moving forward!\"",
+        "imageUrl": "/storage/images/sb_st_875ac2cf_4.svg",
+        "durationSec": 5
+      }
+    ],
+    "createdAt": "2026-12-01T19:41:21.162Z"
+  },
+  {
+    "id": "st_c1b48ef2",
+    "title": "Autodraft Studio Showcase",
+    "prompt": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds.",
+    "style": "Cartoon Studio V2",
+    "status": "COMPLETED",
+    "outline": [
+      {
+        "chapter": 1,
+        "heading": "Chapter 1",
+        "summary": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 1 narration."
+      },
+      {
+        "chapter": 2,
+        "heading": "Chapter 2",
+        "summary": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 2 narration."
+      },
+      {
+        "chapter": 3,
+        "heading": "Chapter 3",
+        "summary": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 3 narration."
+      },
+      {
+        "chapter": 4,
+        "heading": "Chapter 4",
+        "summary": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 4 narration."
+      }
+    ],
+    "characters": [
+      {
+        "name": "Hero",
+        "role": "Protagonist",
+        "traits": "Brave"
+      }
+    ],
+    "scenes": [
+      {
+        "id": "sc_1",
+        "chapter": 1,
+        "heading": "Chapter 1",
+        "narration": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 1 narration.",
+        "dialogue": "Hero: \"Let's keep moving forward!\"",
+        "imageUrl": "/storage/images/sb_st_c1b48ef2_1.svg",
+        "durationSec": 5
+      },
+      {
+        "id": "sc_2",
+        "chapter": 2,
+        "heading": "Chapter 2",
+        "narration": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 2 narration.",
+        "dialogue": "Hero: \"Let's keep moving forward!\"",
+        "imageUrl": "/storage/images/sb_st_c1b48ef2_2.svg",
+        "durationSec": 5
+      },
+      {
+        "id": "sc_3",
+        "chapter": 3,
+        "heading": "Chapter 3",
+        "narration": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 3 narration.",
+        "dialogue": "Hero: \"Let's keep moving forward!\"",
+        "imageUrl": "/storage/images/sb_st_c1b48ef2_3.svg",
+        "durationSec": 5
+      },
+      {
+        "id": "sc_4",
+        "chapter": 4,
+        "heading": "Chapter 4",
+        "narration": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 4 narration.",
+        "dialogue": "Hero: \"Let's keep moving forward!\"",
+        "imageUrl": "/storage/images/sb_st_c1b48ef2_4.svg",
+        "durationSec": 5
+      }
+    ],
+    "createdAt": "2026-12-01T19:41:02.052Z"
+  },
+  {
+    "id": "st_f404f7d4",
+    "title": "Autodraft Studio Showcase",
+    "prompt": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds.",
+    "style": "Cartoon Studio V2",
+    "status": "COMPLETED",
+    "outline": [
+      {
+        "chapter": 1,
+        "heading": "Chapter 1",
+        "summary": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 1 narration."
+      },
+      {
+        "chapter": 2,
+        "heading": "Chapter 2",
+        "summary": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 2 narration."
+      },
+      {
+        "chapter": 3,
+        "heading": "Chapter 3",
+        "summary": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 3 narration."
+      },
+      {
+        "chapter": 4,
+        "heading": "Chapter 4",
+        "summary": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 4 narration."
+      }
+    ],
+    "characters": [
+      {
+        "name": "Hero",
+        "role": "Protagonist",
+        "traits": "Brave"
+      }
+    ],
+    "scenes": [
+      {
+        "id": "sc_1",
+        "chapter": 1,
+        "heading": "Chapter 1",
+        "narration": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 1 narration.",
+        "dialogue": "Hero: \"Let's keep moving forward!\"",
+        "imageUrl": "/storage/images/sb_st_f404f7d4_1.svg",
+        "durationSec": 5
+      },
+      {
+        "id": "sc_2",
+        "chapter": 2,
+        "heading": "Chapter 2",
+        "narration": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 2 narration.",
+        "dialogue": "Hero: \"Let's keep moving forward!\"",
+        "imageUrl": "/storage/images/sb_st_f404f7d4_2.svg",
+        "durationSec": 5
+      },
+      {
+        "id": "sc_3",
+        "chapter": 3,
+        "heading": "Chapter 3",
+        "narration": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 3 narration.",
+        "dialogue": "Hero: \"Let's keep moving forward!\"",
+        "imageUrl": "/storage/images/sb_st_f404f7d4_3.svg",
+        "durationSec": 5
+      },
+      {
+        "id": "sc_4",
+        "chapter": 4,
+        "heading": "Chapter 4",
+        "narration": "A creator brings cartoon characters, cinema scenes, and whiteboard animations to life in 60 seconds. — scene 4 narration.",
+        "dialogue": "Hero: \"Let's keep moving forward!\"",
+        "imageUrl": "/storage/images/sb_st_f404f7d4_4.svg",
+        "durationSec": 5
+      }
+    ],
+    "createdAt": "2026-12-01T19:34:13.409Z"
+  }
+]

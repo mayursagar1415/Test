@@ -1,0 +1,77 @@
+[
+  {
+    "id": "proj_52bde995",
+    "name": "Autodraft 1-Min Demo Reel",
+    "projectType": "ANIMATION",
+    "model_id": 1103,
+    "modelName": "Cartoon Studio V2",
+    "aspectRatio": "16:9",
+    "trashed": false,
+    "shared": false,
+    "createdAt": "2026-12-01T19:41:21.076Z",
+    "updatedAt": "2026-12-01T19:41:21.076Z"
+  },
+  {
+    "id": "proj_9a135dcd",
+    "name": "Autodraft 1-Min Demo Reel",
+    "projectType": "ANIMATION",
+    "model_id": 1103,
+    "modelName": "Cartoon Studio V2",
+    "aspectRatio": "16:9",
+    "trashed": false,
+    "shared": false,
+    "createdAt": "2026-12-01T19:41:01.951Z",
+    "updatedAt": "2026-12-01T19:41:01.951Z"
+  },
+  {
+    "id": "proj_f1c40354",
+    "name": "Autodraft 1-Min Demo Reel",
+    "projectType": "ANIMATION",
+    "model_id": 1103,
+    "modelName": "Cartoon Studio V2",
+    "aspectRatio": "16:9",
+    "trashed": false,
+    "shared": false,
+    "createdAt": "2026-12-01T19:34:13.273Z",
+    "updatedAt": "2026-12-01T19:34:13.273Z"
+  },
+  {
+    "id": "proj_101",
+    "name": "Village Moral Story Ep 1",
+    "projectType": "ANIMATION",
+    "model_id": 1107,
+    "modelName": "Village Folklore",
+    "thumbnail": "/storage/assets/thumbnails/lora-styles/1107.png",
+    "aspectRatio": "16:9",
+    "trashed": false,
+    "shared": false,
+    "createdAt": "2026-11-28T09:15:00.000Z",
+    "updatedAt": "2026-12-01T14:20:00.000Z"
+  },
+  {
+    "id": "proj_102",
+    "name": "Cyberpunk Webtoon Trailer",
+    "projectType": "IMAGE",
+    "model_id": 1105,
+    "modelName": "Webtoon Pro",
+    "thumbnail": "/storage/assets/thumbnails/lora-styles/1105.png",
+    "aspectRatio": "9:16",
+    "trashed": false,
+    "shared": true,
+    "createdAt": "2026-11-25T16:40:00.000Z",
+    "updatedAt": "2026-11-30T11:05:00.000Z"
+  },
+  {
+    "id": "proj_103",
+    "name": "Kids Rhymes - Jungle Friends",
+    "projectType": "ANIMATION",
+    "model_id": 1106,
+    "modelName": "Kids Storyteller",
+    "thumbnail": "/storage/assets/thumbnails/lora-styles/1106.png",
+    "aspectRatio": "16:9",
+    "trashed": false,
+    "shared": false,
+    "createdAt": "2026-11-20T08:00:00.000Z",
+    "updatedAt": "2026-11-29T18:30:00.000Z"
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "gen_0340f022",
+    "projectId": "proj_f1c40354",
+    "action": "TXT2IMG",
+    "prompt": "A brave young hero standing in a sunlit cartoon village, expressive pose",
+    "negativePrompt": "blurry, distorted, low quality",
+    "style": "Cartoon Studio V2",
+    "aspectRatio": "16:9",
+    "imageUrl": "/storage/images/gen_0340f022.svg",
+    "status": "COMPLETED",
+    "createdAt": "2026-12-01T19:34:40.402Z"
+  },
+  {
+    "id": "gen_7a88bd3f",
+    "projectId": "proj_f1c40354",
+    "action": "TXT2IMG",
+    "prompt": "A brave young hero standing in a sunlit cartoon village, expressive pose",
+    "negativePrompt": "blurry, distorted, low quality",
+    "style": "Cartoon Studio V2",
+    "aspectRatio": "16:9",
+    "imageUrl": "/storage/images/gen_7a88bd3f.svg",
+    "status": "COMPLETED",
+    "createdAt": "2026-12-01T19:34:40.400Z"
+  },
+  {
+    "id": "gen_6bfe0421",
+    "projectId": "proj_101",
+    "action": "TXT2IMG",
+    "prompt": "A brave young hero standing in a sunlit cartoon village, expressive pose",
+    "negativePrompt": "blurry, distorted, low quality",
+    "style": "Village Folklore",
+    "aspectRatio": "16:9",
+    "imageUrl": "/storage/images/gen_6bfe0421.svg",
+    "status": "COMPLETED",
+    "createdAt": "2026-12-01T19:33:25.524Z"
+  },
+  {
+    "id": "gen_6b61309f",
+    "projectId": "proj_101",
+    "action": "TXT2IMG",
+    "prompt": "A brave young hero standing in a sunlit cartoon village, expressive pose",
+    "negativePrompt": "blurry, distorted, low quality",
+    "style": "Village Folklore",
+    "aspectRatio": "16:9",
+    "imageUrl": "/storage/images/gen_6b61309f.svg",
+    "status": "COMPLETED",
+    "createdAt": "2026-12-01T19:33:25.521Z"
+  },
+  {
+    "id": "gen_b6df00e6",
+    "projectId": "proj_101",
+    "action": "TXT2IMG",
+    "prompt": "A brave young hero standing in a sunlit cartoon village, expressive pose",
+    "negativePrompt": "blurry, distorted, low quality",
+    "style": "Village Folklore",
+    "aspectRatio": "16:9",
+    "imageUrl": "/storage/images/gen_b6df00e6.svg",
+    "status": "COMPLETED",
+    "createdAt": "2026-12-01T19:33:16.267Z"
+  },
+  {
+    "id": "gen_1e0fe740",
+    "projectId": "proj_101",
+    "action": "TXT2IMG",
+    "prompt": "A brave young hero standing in a sunlit cartoon village, expressive pose",
+    "negativePrompt": "blurry, distorted, low quality",
+    "style": "Village Folklore",
+    "aspectRatio": "16:9",
+    "imageUrl": "/storage/images/gen_1e0fe740.svg",
+    "status": "COMPLETED",
+    "createdAt": "2026-12-01T19:33:16.248Z"
+  },
+  {
+    "id": "gen_eab6333b",
+    "projectId": "proj_101",
+    "action": "TXT2IMG",
+    "prompt": "A brave young hero standing in a sunlit cartoon village, expressive pose",
+    "negativePrompt": "blurry, distorted, low quality",
+    "style": "Village Folklore",
+    "aspectRatio": "16:9",
+    "imageUrl": "/storage/images/gen_eab6333b.svg",
+    "status": "COMPLETED",
+    "createdAt": "2026-12-01T19:06:36.481Z"
+  },
+  {
+    "id": "gen_264f05c6",
+    "projectId": "proj_101",
+    "action": "TXT2IMG",
+    "prompt": "A brave young hero standing in a sunlit cartoon village, expressive pose",
+    "negativePrompt": "blurry, distorted, low quality",
+    "style": "Village Folklore",
+    "aspectRatio": "16:9",
+    "imageUrl": "/storage/images/gen_264f05c6.svg",
+    "status": "COMPLETED",
+    "createdAt": "2026-12-01T19:06:36.477Z"
+  },
+  {
+    "id": "gen_41b838ab",
+    "projectId": "proj_101",
+    "action": "TXT2IMG",
+    "prompt": "E2E Village Hero",
+    "negativePrompt": "",
+    "style": "Cartoon Studio V2",
+    "aspectRatio": "16:9",
+    "imageUrl": "/storage/images/gen_41b838ab.svg",
+    "status": "COMPLETED",
+    "createdAt": "2026-12-01T19:04:45.730Z"
+  }
+]

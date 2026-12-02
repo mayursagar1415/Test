@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1103,
+    "title": "Cartoon Studio V2",
+    "type": "ANIMATION",
+    "description": "Vibrant 2D cartoon animation style with clean outlines and expressive characters.",
+    "base_model_style": "cartoon-lora-v2",
+    "thumbnail": "/storage/assets/thumbnails/lora-styles/1103.png",
+    "state": "ACTIVE",
+    "auto_optimise": true,
+    "accent": "#4285F4"
+  },
+  {
+    "id": 1104,
+    "title": "Anime Fantasy",
+    "type": "IMAGE",
+    "description": "High-detail Japanese anime cel-shading with dramatic lighting.",
+    "base_model_style": "coco-lora-v2",
+    "thumbnail": "/storage/assets/thumbnails/lora-styles/1104.png",
+    "state": "ACTIVE",
+    "auto_optimise": true,
+    "accent": "#A855F7"
+  },
+  {
+    "id": 1105,
+    "title": "Webtoon Pro",
+    "type": "ANIMATION",
+    "description": "Modern Korean webtoon & manhwa linework and dynamic panels.",
+    "base_model_style": "webtoon-lora-v2",
+    "thumbnail": "/storage/assets/thumbnails/lora-styles/1105.png",
+    "state": "ACTIVE",
+    "auto_optimise": true,
+    "accent": "#EC4899"
+  },
+  {
+    "id": 1106,
+    "title": "Kids Storyteller",
+    "type": "ANIMATION",
+    "description": "Warm, friendly children's storybook & rhyme illustration style.",
+    "base_model_style": "kids-lora-v2",
+    "thumbnail": "/storage/assets/thumbnails/lora-styles/1106.png",
+    "state": "ACTIVE",
+    "auto_optimise": true,
+    "accent": "#57B557"
+  },
+  {
+    "id": 1107,
+    "title": "Village Folklore",
+    "type": "ANIMATION",
+    "description": "Rich Indian & rural village storytelling scenery and characters.",
+    "base_model_style": "village-lora-v2",
+    "thumbnail": "/storage/assets/thumbnails/lora-styles/1107.png",
+    "state": "ACTIVE",
+    "auto_optimise": true,
+    "accent": "#F59E0B"
+  },
+  {
+    "id": 1109,
+    "title": "Dark Thriller",
+    "type": "IMAGE",
+    "description": "Moody suspense noir lighting for mystery & horror stories.",
+    "base_model_style": "thriller-lora-v2",
+    "thumbnail": "/storage/assets/thumbnails/lora-styles/1109.png",
+    "state": "ACTIVE",
+    "auto_optimise": true,
+    "accent": "#E56161"
+  },
+  {
+    "id": 1114,
+    "title": "Digital Painting",
+    "type": "IMAGE",
+    "description": "Lush painterly brushstrokes for concept art and backgrounds.",
+    "base_model_style": "painting-lora-v2",
+    "thumbnail": "/storage/assets/thumbnails/lora-styles/1114.png",
+    "state": "ACTIVE",
+    "auto_optimise": true,
+    "accent": "#06B6D4"
+  },
+  {
+    "id": 1123,
+    "title": "Semi-Realistic 3D",
+    "type": "IMAGE",
+    "description": "Stylized 3D cinematic look for ads, thumbnails, and characters.",
+    "base_model_style": "semi-realistic-v2",
+    "thumbnail": "/storage/assets/thumbnails/lora-styles/1123.png",
+    "state": "ACTIVE",
+    "auto_optimise": true,
+    "accent": "#DDEF93"
+  }
+]

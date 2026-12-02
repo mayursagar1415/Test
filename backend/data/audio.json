@@ -1,0 +1,46 @@
+[
+  {
+    "id": "aud_334cf65a",
+    "kind": "SPEECH",
+    "text": "Welcome to Autodraft AI Studio. Create animations, cinema scenes, and stories in seconds.",
+    "voiceId": "v_arjun",
+    "voiceName": "Arjun (Storyteller)",
+    "language": "English (IN)",
+    "audioUrl": "/storage/audio/aud_334cf65a.wav",
+    "status": "COMPLETED",
+    "createdAt": "2026-12-01T19:41:21.222Z"
+  },
+  {
+    "id": "aud_9ce4954d",
+    "kind": "SPEECH",
+    "text": "Welcome to Autodraft AI Studio. Create animations, cinema scenes, and stories in seconds.",
+    "voiceId": "v_arjun",
+    "voiceName": "Arjun (Storyteller)",
+    "language": "English (IN)",
+    "audioUrl": "/storage/audio/aud_9ce4954d.wav",
+    "status": "COMPLETED",
+    "createdAt": "2026-12-01T19:41:02.109Z"
+  },
+  {
+    "id": "aud_9970ca35",
+    "kind": "SPEECH",
+    "text": "Welcome to Autodraft AI Studio. Create animations, cinema scenes, and stories in seconds.",
+    "voiceId": "v_arjun",
+    "voiceName": "Arjun (Storyteller)",
+    "language": "English (IN)",
+    "audioUrl": "/storage/audio/aud_9970ca35.wav",
+    "status": "COMPLETED",
+    "createdAt": "2026-12-01T19:34:13.469Z"
+  },
+  {
+    "id": "aud_ea4e243b",
+    "kind": "SPEECH",
+    "text": "Hello from Autodraft local!",
+    "voiceId": "v_arjun",
+    "voiceName": "Arjun (Storyteller)",
+    "language": "English (IN)",
+    "audioUrl": "/storage/audio/aud_ea4e243b.wav",
+    "status": "COMPLETED",
+    "createdAt": "2026-12-01T19:04:45.752Z"
+  }
+]

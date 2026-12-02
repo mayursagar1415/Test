@@ -1,0 +1,16 @@
+[
+  {
+    "id": "vid_e2486cdc",
+    "projectId": "proj_f1c40354",
+    "title": "Autodraft 1-Min Demo Reel",
+    "mode": "MCP_DEMO_VIDEO",
+    "prompt": "60-second showcase of Animation Studio, Cinema Studio, Ad Studio, and Whiteboard AI",
+    "aspectRatio": "16:9",
+    "resolution": "720p",
+    "duration": 60,
+    "previewUrl": "/storage/images/vid_e2486cdc.svg",
+    "videoUrl": "/storage/videos/vid_e2486cdc.mp4",
+    "status": "COMPLETED",
+    "createdAt": "2026-12-01T19:34:25.318Z"
+  }
+]
