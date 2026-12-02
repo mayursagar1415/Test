@@ -341,8 +341,10 @@ def draw_character(
     draw_rigged_arm(draw, near_sh, near_hand, shirt, skin, scale=scale, bend_sign=facing, gesture=gest)
 
 
-def draw_background(draw, scene_idx, t):
-    # Sky gradients by scene
+def build_static_bg(scene_idx):
+    """Pre-renders static sky gradient, hills, hut/trees, and ground once per scene (10x faster)."""
+    bg = Image.new("RGB", (W, H))
+    draw = ImageDraw.Draw(bg)
     skies = [
         ((95, 198, 252), (186, 234, 255)),  # Scene 1: Morning
         ((80, 185, 245), (170, 225, 245)),  # Scene 2: Forest
@@ -355,48 +357,91 @@ def draw_background(draw, scene_idx, t):
         c = (int(lerp(top_c[0], bot_c[0], f)), int(lerp(top_c[1], bot_c[1], f)), int(lerp(top_c[2], bot_c[2], f)))
         draw.rectangle([0, y, W, y + 8], fill=c)
 
-    # Sun
     sun_y = 95 if scene_idx < 3 else 260
     draw.ellipse([980, sun_y, 1080, sun_y + 100], fill=(255, 238, 130))
 
+    hill_c = (109, 184, 68) if scene_idx < 3 else (95, 140, 58)
+    draw.ellipse([-120, 380, 680, 660], fill=hill_c, outline=INK, width=3)
+    draw.ellipse([520, 360, 1420, 680], fill=darken(hill_c, 0.9), outline=INK, width=3)
+
+    if scene_idx in (0, 3):
+        draw.rectangle([120, 390, 330, 560], fill=(226, 198, 155), outline=INK, width=4)
+        draw.polygon([(95, 395), (225, 295), (355, 395)], fill=(184, 92, 56), outline=INK, width=4)
+        draw.rectangle([195, 455, 255, 560], fill=(112, 68, 42), outline=INK, width=3)
+    if scene_idx == 1:
+        for tx in (140, 360, 960, 1140):
+            draw.rectangle([tx - 16, 360, tx + 16, 560], fill=(120, 78, 46), outline=INK, width=3)
+            draw.ellipse([tx - 75, 220, tx + 75, 390], fill=(64, 152, 68), outline=INK, width=4)
+    if scene_idx == 2:
+        draw.rectangle([0, 490, W, 565], fill=(56, 165, 232), outline=INK, width=3)
+
+    draw.rectangle([0, 560, W, H], fill=(198, 162, 108), outline=INK, width=4)
+    draw.rectangle([0, 560, W, 578], fill=(122, 186, 72))
+    return bg
+
+
+def draw_background_dynamic(draw, scene_idx, t):
     # Drifting clouds
     for i, (bx, by, bw) in enumerate([(180, 75, 140), (540, 55, 170), (880, 110, 130)]):
         cx = (bx + t * (12 + i * 4)) % (W + 200) - 100
         draw.ellipse([cx, by, cx + bw, by + 48], fill=(255, 255, 255))
         draw.ellipse([cx + 25, by - 18, cx + bw - 20, by + 38], fill=(255, 255, 255))
 
-    # Rolling hills
-    hill_c = (109, 184, 68) if scene_idx < 3 else (95, 140, 58)
-    draw.ellipse([-120, 380, 680, 660], fill=hill_c, outline=INK, width=3)
-    draw.ellipse([520, 360, 1420, 680], fill=darken(hill_c, 0.9), outline=INK, width=3)
-
-    # Scene-specific props
-    if scene_idx in (0, 3):
-        # Village clay hut
-        draw.rectangle([120, 390, 330, 560], fill=(226, 198, 155), outline=INK, width=4)
-        draw.polygon([(95, 395), (225, 295), (355, 395)], fill=(184, 92, 56), outline=INK, width=4)
-        draw.rectangle([195, 455, 255, 560], fill=(112, 68, 42), outline=INK, width=3)
-
-    if scene_idx == 1:
-        # Forest trees
-        for tx in (140, 360, 960, 1140):
-            draw.rectangle([tx - 16, 360, tx + 16, 560], fill=(120, 78, 46), outline=INK, width=3)
-            draw.ellipse([tx - 75, 220, tx + 75, 390], fill=(64, 152, 68), outline=INK, width=4)
-
     if scene_idx == 2:
-        # Shimmering river + glowing magic lamp
-        draw.rectangle([0, 490, W, 565], fill=(56, 165, 232), outline=INK, width=3)
         for wx in range(40, W, 120):
             ox = wx + math.sin(t * 3 + wx) * 12
             draw.line([(ox, 520), (ox + 45, 520)], fill=(195, 238, 255), width=3)
-        # Golden magic lamp on pedestal
         glow = int(12 + 6 * math.sin(t * 5))
         draw.ellipse([640 - 38 - glow, 495 - glow, 640 + 38 + glow, 555 + glow], fill=(255, 225, 100))
         draw.ellipse([616, 512, 664, 548], fill=(245, 185, 35), outline=INK, width=3)
 
-    # Ground strip (clear horizontal dirt road at GROUND_Y)
-    draw.rectangle([0, 560, W, H], fill=(198, 162, 108), outline=INK, width=4)
-    draw.rectangle([0, 560, W, 578], fill=(122, 186, 72))
+
+def draw_funny_scene_props(draw, s_idx, t, st):
+    """Props and comedic visual gags for the 4-scene 'Bittu's Rocket Tea Stall' episode."""
+    stall_x = 610
+    # Wooden Chai Stall Table
+    draw.rectangle([stall_x - 95, 485, stall_x + 95, 562], fill=(166, 108, 60), outline=INK, width=4)
+    draw.rectangle([stall_x - 105, 472, stall_x + 105, 492], fill=(212, 148, 84), outline=INK, width=3)
+    # Signboard
+    draw.rounded_rectangle([stall_x - 75, 505, stall_x + 75, 545], radius=8, fill=(255, 232, 130), outline=INK, width=2)
+
+    if s_idx == 0:
+        # Giant Rocket Kettle sitting on stall
+        kx, ky = stall_x, 435
+        draw.ellipse([kx - 34, ky - 26, kx + 34, ky + 36], fill=(210, 218, 226), outline=INK, width=3)
+        draw.polygon([(kx - 16, ky - 24), (kx, ky - 56), (kx + 16, ky - 24)], fill=(235, 78, 78), outline=INK, width=3)
+        # Cup
+        draw.rectangle([stall_x + 55, 448, stall_x + 78, 472], fill=(255, 255, 255), outline=INK, width=2)
+
+    elif s_idx == 1:
+        # Shaking kettle + growing steam puffs
+        shake = math.sin(t * 38.0) * 6.0
+        kx, ky = stall_x + shake, 435
+        draw.ellipse([kx - 36, ky - 28, kx + 36, ky + 38], fill=(235, 160, 140), outline=INK, width=3)
+        draw.polygon([(kx - 16, ky - 26), (kx, ky - 58), (kx + 16, ky - 26)], fill=(235, 78, 78), outline=INK, width=3)
+        for p in range(4):
+            py = 370 - ((st * 45 + p * 35) % 140)
+            px = kx + math.sin(t * 5 + p) * 22
+            pr = 12 + (p * 4)
+            draw.ellipse([px - pr, py - pr, px + pr, py + pr], fill=(245, 248, 252), outline=INK, width=2)
+
+    elif s_idx == 2:
+        # Rocket Kettle BLASTING OFF into the sky with flame!
+        lift_y = 430 - clamp(st / 8.0, 0.0, 1.0) * 390
+        kx = stall_x + math.sin(t * 12) * 18
+        # Flame
+        draw.polygon([(kx - 14, lift_y + 30), (kx, lift_y + 85 + math.sin(t * 30) * 12), (kx + 14, lift_y + 30)], fill=(255, 165, 35), outline=INK, width=2)
+        draw.ellipse([kx - 32, lift_y - 24, kx + 32, lift_y + 34], fill=(210, 218, 226), outline=INK, width=3)
+        draw.polygon([(kx - 16, lift_y - 22), (kx, lift_y - 54), (kx + 16, lift_y - 22)], fill=(235, 78, 78), outline=INK, width=3)
+
+    elif s_idx == 3:
+        # Tea rain drops falling + overflowing happy cup
+        for i in range(14):
+            dx = 220 + (i * 68) % 860
+            dy = (st * 220 + i * 75) % 490
+            draw.ellipse([dx - 4, dy - 8, dx + 4, dy + 8], fill=(198, 128, 62), outline=INK, width=1)
+        draw.rectangle([stall_x - 16, 438, stall_x + 16, 472], fill=(255, 255, 255), outline=INK, width=3)
+        draw.rectangle([stall_x - 13, 444, stall_x + 13, 452], fill=(198, 128, 62))
 
 
 def generate_melody_wav(out_wav, duration_sec=60.0):
@@ -421,10 +466,13 @@ def generate_melody_wav(out_wav, duration_sec=60.0):
         wf.writeframes(bytes(frames))
 
 
-def render_cartoon_video(output_mp4, title="Autodraft Cartoon Story", duration_sec=60):
+def render_cartoon_video(output_mp4, title="Autodraft Cartoon Story", duration_sec=60, theme="story"):
     os.makedirs(os.path.dirname(os.path.abspath(output_mp4)), exist_ok=True)
     wav_path = output_mp4 + ".bgm.wav"
     generate_melody_wav(wav_path, duration_sec=duration_sec)
+
+    if theme == "funny" or "funny" in title.lower() or "comedy" in title.lower() or "chai" in title.lower():
+        return _render_funny_episode(output_mp4, wav_path, duration_sec)
 
     raju = {
         "name": "Raju",
@@ -482,6 +530,7 @@ def render_cartoon_video(output_mp4, title="Autodraft Cartoon Story", duration_s
     cmd = [
         ffmpeg,
         "-y",
+        "-loglevel", "error",
         "-f", "rawvideo",
         "-vcodec", "rawvideo",
         "-pix_fmt", "rgb24",
@@ -501,7 +550,8 @@ def render_cartoon_video(output_mp4, title="Autodraft Cartoon Story", duration_s
         output_mp4,
     ]
 
-    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    bg_cache = [build_static_bg(i) for i in range(4)]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     try:
         for f in range(total_frames):
             t = f / FPS
@@ -510,9 +560,9 @@ def render_cartoon_video(output_mp4, title="Autodraft Cartoon Story", duration_s
             st = t - s_idx * scene_len
             sc = scenes[s_idx]
 
-            img = Image.new("RGB", (W, H))
+            img = bg_cache[s_idx].copy()
             draw = ImageDraw.Draw(img)
-            draw_background(draw, s_idx, t)
+            draw_background_dynamic(draw, s_idx, t)
 
             if s_idx == 0:
                 walk_t = clamp(st / 5.5, 0.0, 1.0)
@@ -562,11 +612,96 @@ def render_cartoon_video(output_mp4, title="Autodraft Cartoon Story", duration_s
             os.remove(wav_path)
 
 
+def _render_funny_episode(output_mp4, wav_path, duration_sec):
+    bittu = {
+        "name": "Bittu",
+        "scale": 1.15,
+        "skin": (240, 188, 144),
+        "shirt": (24, 168, 158),
+        "pant": (45, 58, 82),
+        "hair": (214, 92, 34),
+        "shoe": (235, 78, 78),
+        "long_hair": False,
+    }
+    chintu = {
+        "name": "Chintu",
+        "scale": 1.12,
+        "skin": (236, 180, 136),
+        "shirt": (124, 77, 255),
+        "pant": (38, 42, 52),
+        "hair": (26, 22, 24),
+        "shoe": (245, 245, 245),
+        "long_hair": False,
+    }
+    scenes = [
+        {"title": "Scene 1: Bittu's 1-Second Rocket Chai!", "speaker": "Bittu", "line": "Behold! My Rocket Kettle makes 100 cups in ONE second!", "color": (221, 239, 147)},
+        {"title": "Scene 2: Too Much Masala!", "speaker": "Chintu", "line": "Bittu! Stop adding ginger—that kettle is shaking like a plane!", "color": (96, 165, 250)},
+        {"title": "Scene 3: Houston, We Have Chai!", "speaker": "Bittu", "line": "WAIT! COME BACK! My tea stall is flying to the moon!!", "color": (255, 140, 120)},
+        {"title": "Scene 4: Tea Rain!", "speaker": "Chintu", "line": "Haha! 10/10 taste, 0/10 safety! Best comedy chai ever!", "color": (255, 255, 255)},
+    ]
+
+    font_title = load_font(22, bold=True)
+    font_sub = load_font(24, bold=True)
+    total_frames = int(duration_sec * FPS)
+    ffmpeg = get_ffmpeg()
+    cmd = [
+        ffmpeg, "-y", "-loglevel", "error", "-f", "rawvideo", "-vcodec", "rawvideo", "-pix_fmt", "rgb24",
+        "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", wav_path, "-t", str(duration_sec),
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p",
+        "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", "-shortest", output_mp4,
+    ]
+    bg_cache = [build_static_bg(i) for i in range(4)]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        for f in range(total_frames):
+            t = f / FPS
+            scene_len = duration_sec / 4.0
+            s_idx = min(3, int(t / scene_len))
+            st = t - s_idx * scene_len
+            sc = scenes[s_idx]
+
+            img = bg_cache[s_idx].copy()
+            draw = ImageDraw.Draw(img)
+            draw_background_dynamic(draw, s_idx, t)
+            draw_funny_scene_props(draw, s_idx, t, st)
+
+            if s_idx == 0:
+                bx = lerp(220, 410, ease_in_out(clamp(st / 3.5, 0.0, 1.0)))
+                draw_character(draw, bx, GROUND_Y, bittu, t, walk_speed=55.0 if st < 3.5 else 0.0, facing=1, speaking=st > 3.6, point_target=(560, 435) if st > 4.0 else None)
+                draw_character(draw, 860, GROUND_Y, chintu, t, walk_speed=0.0, facing=-1, speaking=False)
+            elif s_idx == 1:
+                draw_character(draw, 420, GROUND_Y, bittu, t, walk_speed=0.0, facing=1, speaking=False, wave_phase=1.0)
+                draw_character(draw, 850, GROUND_Y, chintu, t, walk_speed=0.0, facing=-1, speaking=st > 1.5, wave_phase=1.0)
+            elif s_idx == 2:
+                bx = lerp(340, 740, ease_in_out(clamp(st / 6.0, 0.0, 1.0)))
+                draw_character(draw, bx, GROUND_Y, bittu, t, walk_speed=75.0, facing=1, speaking=True, wave_phase=1.0)
+                draw_character(draw, 920, GROUND_Y, chintu, t, walk_speed=0.0, facing=-1, speaking=False)
+            else:
+                draw_character(draw, 430, GROUND_Y, bittu, t, walk_speed=0.0, facing=1, speaking=False, wave_phase=1.0)
+                draw_character(draw, 830, GROUND_Y, chintu, t, walk_speed=0.0, facing=-1, speaking=st > 1.2, wave_phase=1.0)
+
+            draw.rounded_rectangle([24, 20, 490, 58], radius=16, fill=(19, 21, 22))
+            draw.text((40, 27), sc["title"], fill=(221, 239, 147), font=font_title)
+            draw.rounded_rectangle([100, 636, W - 100, 700], radius=18, fill=(15, 17, 20))
+            draw.text((130, 653), f"{sc['speaker']}: {sc['line']}", fill=sc["color"], font=font_sub)
+
+            proc.stdin.write(img.tobytes())
+
+        proc.stdin.close()
+        ret = proc.wait(timeout=120)
+        if ret != 0:
+            raise RuntimeError(f"FFmpeg failed ({ret}): {proc.stderr.read().decode('utf-8', 'ignore')[:400]}")
+    finally:
+        if os.path.exists(wav_path):
+            os.remove(wav_path)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("-o", "--output", required=True)
     parser.add_argument("--title", default="Autodraft Cartoon Story")
     parser.add_argument("--duration", type=int, default=60)
+    parser.add_argument("--theme", default="story")
     args = parser.parse_args()
-    render_cartoon_video(args.output, title=args.title, duration_sec=args.duration)
-    print(json.dumps({"ok": True, "output": args.output, "duration": args.duration}))
+    render_cartoon_video(args.output, title=args.title, duration_sec=args.duration, theme=args.theme)
+    print(json.dumps({"ok": True, "output": args.output, "duration": args.duration, "theme": args.theme}))

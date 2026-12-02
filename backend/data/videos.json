@@ -1,5 +1,19 @@
 [
   {
+    "id": "vid_a33a1432",
+    "projectId": "proj_53cb8893",
+    "title": "Bittu's Rocket Tea Stall - Funny Comedy",
+    "mode": "MCP_DEMO_VIDEO",
+    "prompt": "Funny 1-minute cartoon comedy about Bittu's rocket-powered chai kettle blasting off into the sky",
+    "aspectRatio": "16:9",
+    "resolution": "720p",
+    "duration": 60,
+    "previewUrl": "/storage/images/vid_a33a1432.svg",
+    "videoUrl": "/storage/videos/vid_a33a1432.mp4",
+    "status": "COMPLETED",
+    "createdAt": "2026-12-02T04:37:22.127Z"
+  },
+  {
     "id": "vid_e2486cdc",
     "projectId": "proj_f1c40354",
     "title": "Autodraft 1-Min Demo Reel",

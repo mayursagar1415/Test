@@ -125,7 +125,7 @@ export function renderLocalDemoVideo(id, title = "Autodraft Cartoon Story", prom
   execFileSync(
     python,
     [scriptPath, "-o", outPath, "--title", title || prompt || "Autodraft Cartoon Story", "--duration", String(durationSec)],
-    { stdio: "ignore", timeout: 180000 }
+    { stdio: "ignore", timeout: 300000 }
   );
 
   return `/storage/videos/${outFilename}`;
